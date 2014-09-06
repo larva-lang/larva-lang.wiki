@@ -1,1 +1,7 @@
-设计初衷
+# todos:
+
+exceptions
+
+# task process
+
+# How to contribute
